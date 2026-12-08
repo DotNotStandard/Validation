@@ -20,7 +20,6 @@ namespace DotNotStandard.Validation.Core
 		public CharacterSetValidationRule(IPropertyInfo primaryProperty, string allowedCharacterSetName)
 			: base(primaryProperty)
 		{
-			InputProperties = new List<Csla.Core.IPropertyInfo> { primaryProperty };
 			_allowedCharacterSetName = allowedCharacterSetName;
 		}
 

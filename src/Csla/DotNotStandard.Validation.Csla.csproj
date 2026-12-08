@@ -3,7 +3,7 @@
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
 	<PackageId>DotNotStandard.Validation.Csla</PackageId>
-	<Version>2.0.0</Version>
+	<Version>10.2.0</Version>
 	<Authors>DotNotStandard</Authors>
 	<Product>DotNotStandard.Validation</Product>
 	<Description>Validation for .NET Csla applications, including CharacterSet tests</Description>
@@ -17,7 +17,7 @@
   </PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Csla" Version="6.0.0" />
+		<PackageReference Include="Csla" Version="10.2.0" />
 	</ItemGroup>
 
 	<ItemGroup>
